@@ -1,0 +1,22 @@
+@font-face{font-family:Readex;src:url(readex-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Readex;src:url(readex-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:dark;--bg:#1b1a18;--card:#272521;--edge:#121110;--ink:#f7f3ec;--muted:#c4bbab;--amber:#ffb547;--amber-low:#c9822a;--on:#1b1a18}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Readex,"Noto Sans","Segoe UI",system-ui,sans-serif}
+header{background:var(--amber) repeating-conic-gradient(#f5a93a 0 25%,transparent 0 50%) 0 0/88px 88px;border-radius:0 0 24px 24px;color:var(--on)}
+.bar{max-width:42rem;margin:auto;padding:20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:22px;color:inherit;text-decoration:none}
+.brand img{border-radius:12px;box-shadow:0 4px 0 var(--amber-low)}
+select{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border:0;border-radius:12px;background:var(--bg);color:var(--ink);box-shadow:0 4px 0 var(--amber-low)}
+main{max-width:42rem;margin:auto;padding:32px 20px 64px}
+h1{font-size:clamp(28px,7vw,38px);line-height:1.2;margin:0 0 8px;text-wrap:balance}
+h2{font-size:18px;line-height:1.4;margin:0 0 6px}
+p{margin:0 0 10px;color:var(--muted)}p:last-child{margin:0}
+.when{font-size:15px;margin-bottom:20px}.lead{color:var(--ink)}
+h1+section{margin-top:24px}
+section{background:var(--card);border-radius:18px;padding:18px 20px;margin-top:12px;box-shadow:0 4px 0 var(--edge)}
+ol{margin:0 0 10px;padding-inline-start:1.4em;color:var(--ink)}li{padding-block:3px}li::marker{color:var(--amber);font-weight:700}
+a{color:var(--amber);text-underline-offset:3px;overflow-wrap:anywhere}
+.key{display:inline-block;margin:6px 0 8px;padding:12px 22px;border-radius:14px;background:var(--amber);color:var(--on);font-weight:700;text-decoration:none;box-shadow:0 4px 0 var(--amber-low)}
+.key:active{transform:translateY(3px);box-shadow:0 1px 0 var(--amber-low)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
